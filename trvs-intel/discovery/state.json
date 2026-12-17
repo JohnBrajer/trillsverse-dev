@@ -342,7 +342,7 @@
           "status": "pending"
         }
       },
-      "lastSuccess": "2026-12-16T17:14:45.403Z"
+      "lastSuccess": "2026-12-17T00:05:07.039Z"
     },
     "lultrills.com": {
       "urls": {
@@ -701,7 +701,7 @@
           "status": "pending"
         }
       },
-      "lastSuccess": "2026-12-16T17:14:45.403Z"
+      "lastSuccess": "2026-12-17T00:05:07.039Z"
     },
     "mymindmine.com": {
       "urls": {
@@ -1042,7 +1042,7 @@
           "status": "pending"
         }
       },
-      "lastSuccess": "2026-12-16T17:14:45.403Z"
+      "lastSuccess": "2026-12-17T00:05:07.039Z"
     },
     "reallythatmagazine.com": {
       "urls": {
@@ -3191,8 +3191,8 @@
           "notifiedAt": "2026-11-01T06:06:07.086Z"
         }
       },
-      "lastSuccess": "2026-12-16T17:14:45.403Z"
+      "lastSuccess": "2026-12-17T00:05:07.039Z"
     }
   },
-  "updated": "2026-12-16T17:14:45.403Z"
+  "updated": "2026-12-17T00:05:07.039Z"
 }
